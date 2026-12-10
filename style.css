@@ -79,7 +79,8 @@ h3 { font-size: 1.7rem; }
 .hero__inner { display: grid; gap: clamp(24px, 5vw, 56px); align-items: center; }
 @media (min-width: 760px) { .hero__inner { grid-template-columns: auto 1fr; } }
 
-.hero__photo { margin: 0; width: clamp(170px, 42vw, 280px); aspect-ratio: 2 / 3; }
+.hero__photo { margin: 0; width: min(80vw, 340px); aspect-ratio: 2 / 3; justify-self: center; }
+@media (min-width: 760px) { .hero__photo { width: clamp(220px, 28vw, 300px); justify-self: start; } }
 .hero__photo img,
 .hero__placeholder {
   width: 100%; height: 100%; object-fit: cover;
